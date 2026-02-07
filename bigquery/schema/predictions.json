@@ -1,0 +1,6 @@
+[
+  {"name": "minute", "type": "TIMESTAMP", "mode": "REQUIRED"},
+  {"name": "anomaly_score", "type": "FLOAT64", "mode": "NULLABLE"},
+  {"name": "is_anomaly", "type": "BOOL", "mode": "NULLABLE"},
+  {"name": "severity", "type": "STRING", "mode": "NULLABLE"}
+]

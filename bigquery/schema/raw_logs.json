@@ -1,0 +1,9 @@
+[
+  {"name": "timestamp", "type": "TIMESTAMP", "mode": "REQUIRED"},
+  {"name": "method", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "endpoint", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "status_code", "type": "INTEGER", "mode": "NULLABLE"},
+  {"name": "latency_ms", "type": "INTEGER", "mode": "NULLABLE"},
+  {"name": "bytes_sent", "type": "INTEGER", "mode": "NULLABLE"},
+  {"name": "client_ip", "type": "STRING", "mode": "NULLABLE"}
+]

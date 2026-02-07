@@ -1,0 +1,27 @@
+# Config with secrets
+config/config.env
+*.env
+!config.example.env
+
+# Data
+data/*.json
+data/*.csv
+data/*.parquet
+!data/.gitkeep
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Model artifacts (store in GCS in production)
+*.pkl
+*.joblib
+model_artifacts/
+
+# IDE
+.idea/
+.vscode/
+*.swp
